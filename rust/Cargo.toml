@@ -6,7 +6,7 @@ resolver = "2"
 version = "2.0.2"
 edition = "2021"
 rust-version = "1.82"
-license = "MIT"
+license = "AGPL-3.0-only"
 authors = ["MaroD1M"]
 
 [profile.release]

@@ -385,7 +385,7 @@ Release 工作流会自动压缩并生成 `SHA256SUMS.txt`。
 
 ### 11.2 CI
 
-`.github/workflows/ci.yml`：
+`.github/workflows/ci.yml`（仅 PR 或手动触发，普通分支推送不触发）：
 
 1. Windows + pnpm 12 + Node 24 + Rust stable；
 2. `pnpm install --frozen-lockfile`；
@@ -394,7 +394,7 @@ Release 工作流会自动压缩并生成 `SHA256SUMS.txt`。
 5. `cargo build --release --features custom-protocol`；
 6. 打包目录版、生成 SHA256、执行 `--smoke-test`、上传 artifact。
 
-`.github/workflows/release.yml` 在 `v*` 标签时重复检查并创建 GitHub Release。
+`.github/workflows/release.yml` 仅在创建新的 `v*` 版本标签时重复检查并创建 GitHub Release。
 
 ### 11.3 依赖审计
 

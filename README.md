@@ -4,7 +4,7 @@
 
 [![CI](https://github.com/MaroD1M/melody-gap/actions/workflows/ci.yml/badge.svg)](https://github.com/MaroD1M/melody-gap/actions/workflows/ci.yml)
 [![Release](https://img.shields.io/github/v/release/MaroD1M/melody-gap?display_name=tag)](https://github.com/MaroD1M/melody-gap/releases/latest)
-[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
+[![License: AGPL-3.0](https://img.shields.io/badge/License-AGPL--3.0-blue.svg)](LICENSE)
 [![Platform](https://img.shields.io/badge/platform-Windows%2010%20%7C%2011-2563EB)](https://github.com/MaroD1M/melody-gap/releases/latest)
 [![Rust](https://img.shields.io/badge/Rust-1.82%2B-000000?logo=rust)](https://www.rust-lang.org/)
 [![Tauri](https://img.shields.io/badge/Tauri-2-FFC131?logo=tauri)](https://tauri.app/)
@@ -262,9 +262,9 @@ pnpm check
 pnpm build
 ```
 
-- `.github/workflows/ci.yml`：Windows Runner 上安装 Rust/Node/pnpm，运行格式、
-  clippy、Rust 测试、前端检查与构建，然后构建并冒烟测试便携包；
-- `.github/workflows/release.yml`：推送 `v*` 标签后重复上述检查，生成
+- `.github/workflows/ci.yml`：仅在 PR 或手动触发时，于 Windows Runner 上运行格式、
+  clippy、Rust 测试、前端检查与构建；普通分支推送不会触发；
+- `.github/workflows/release.yml`：只有创建新的 `v*` 版本标签后才重复上述检查，生成
   `MelodyGap-portable-windows-x64.zip` 与 `SHA256SUMS.txt`，并创建 GitHub Release；
 - 版本号同时维护在 `rust/Cargo.toml`、`rust/src-tauri/tauri.conf.json`、
   `rust/package.json` 与 `rust/crates/melodygap-core/src/constants.rs`。
@@ -316,4 +316,7 @@ git push origin "v$VERSION"
 
 ## License
 
-[MIT](LICENSE)
+Copyright (c) 2026 MaroD1M
+
+[GNU Affero General Public License v3.0（AGPL-3.0）](LICENSE)。分发衍生作品或
+通过网络向用户提供服务时，必须按 AGPL-3.0 的要求提供完整对应源码。
