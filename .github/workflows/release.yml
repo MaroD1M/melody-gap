@@ -38,6 +38,7 @@ jobs:
         uses: Swatinem/rust-cache@v2
         with:
           workspaces: rust
+          save-if: false
 
       - name: Install frontend dependencies
         run: pnpm install --frozen-lockfile
