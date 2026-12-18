@@ -1,5 +1,11 @@
-blank_issues_enabled: true
+blank_issues_enabled: false
 contact_links:
-  - name: Security report
+  - name: 安全报告
     url: https://github.com/MaroD1M/melody-gap/security/advisories/new
     about: 请私下报告安全问题，不要公开披露凭据或可利用细节。
+  - name: 误报处理与文件核验
+    url: https://github.com/MaroD1M/melody-gap/blob/main/docs/FALSE_POSITIVES.md
+    about: 安全软件误报、文件核验和相关说明
+  - name: 项目说明
+    url: https://github.com/MaroD1M/melody-gap/blob/main/README.md
+    about: 使用说明、配置和常见问题
